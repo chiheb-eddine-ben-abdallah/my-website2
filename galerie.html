@@ -1,0 +1,183 @@
+<!-- galerie.html -->
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#070A12" />
+  <title>ISIS • Galerie</title>
+  <meta name="description" content="Galerie — Crises sanitaires et économie de la santé — ISIS." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" data-sticky>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="Aller à l'accueil">
+        <img class="brand__logo" src="assets/img/logo.png" alt="Logo ISIS" width="50" height="50" />
+        <span class="brand__text">
+          <span class="brand__uni">ISIS</span>
+          <span class="brand__title">Crises sanitaires & économie de la santé</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" type="button"
+              aria-label="Ouvrir le menu"
+              aria-expanded="false"
+              aria-controls="nav-menu">
+        <span class="nav__toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <div id="nav-menu" class="nav__menu">
+        <a class="nav__link" href="index.html">Accueil</a>
+        <a class="nav__link" href="projet.html">Projet</a>
+        <a class="nav__link" href="themes.html">Thèmes</a>
+        <a class="nav__link" href="equipe.html">Équipe</a>
+        <a class="nav__link is-active" href="galerie.html">Galerie</a>
+        <a class="nav__link" href="ressources.html">Ressources</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__gradient"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__glow bg__glow--a"></div>
+    <div class="bg__glow bg__glow--b"></div>
+  </div>
+
+  <main id="contenu" class="container">
+    <section class="page-head">
+      <div class="page-head__inner glass reveal">
+        <div>
+          <div class="kicker">Galerie</div>
+          <h1 class="page-title">Galerie</h1>
+          <p class="page-subtitle">
+            Grille responsive avec placeholders + légendes. Zone claire pour ajouter vos images.
+            <!-- TODO: Remplacer les images placeholders dans assets/img/ par vos images (mêmes noms ou modifier les src) -->
+          </p>
+        </div>
+        <div class="page-head__meta">
+          <div class="meta">
+            <span class="meta__label">Format</span>
+            <span class="meta__value">Grid responsive</span>
+          </div>
+          <div class="meta">
+            <span class="meta__label">Images</span>
+            <span class="meta__value">Placeholders</span>
+          </div>
+          <div class="meta">
+            <span class="meta__label">Accessibilité</span>
+            <span class="meta__value">Alt + focus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="gallery grid grid--3" aria-label="Galerie d'images">
+        <!-- Card 1 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-01.svg" alt="Illustration Impact Économique" />
+          <figcaption class="gallery__cap">
+            Illustration — Analyse de l'impact économique des crises.
+          </figcaption>
+        </figure>
+
+        <!-- Card 2 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-02.svg" alt="Schéma Gestion des Ressources" />
+          <figcaption class="gallery__cap">
+            Schéma — Pilotage stratégique des ressources hospitalières.
+          </figcaption>
+        </figure>
+
+        <!-- Card 3 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-03.svg" alt="Affiche Préparation Pandémies" />
+          <figcaption class="gallery__cap">
+            Affiche — Protocoles de préparation et réponse aux pandémies.
+          </figcaption>
+        </figure>
+
+        <!-- Card 4 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-04.svg" alt="Photo Rôle Infirmier" />
+          <figcaption class="gallery__cap">
+            Photo — Résilience et leadership infirmier en milieu critique.
+          </figcaption>
+        </figure>
+
+        <!-- Card 5 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-05.svg" alt="Infographie Leçons Économiques" />
+          <figcaption class="gallery__cap">
+            Infographie — Synthèse des leçons économiques post-pandémie.
+          </figcaption>
+        </figure>
+
+        <!-- Card 6 -->
+        <figure class="gallery__item glass reveal">
+          <img class="gallery__img" src="assets/img/gallery-06.svg" alt="Visuel ISIS / Projet" />
+          <figcaption class="gallery__cap">
+            Visuel — Présentation académique du projet ISIS 2026.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="glass card reveal">
+        <div class="card__header">
+          <h2 class="card__title">Documentation Visuelle</h2>
+          <p class="card__hint">Contexte Clinique</p>
+        </div>
+        <div class="card__body">
+          <div class="prose">
+            <p>
+              Cette section regroupe les schémas stratégiques, les indicateurs économiques et les illustrations du rôle des soignants dans la résilience du système de santé tunisien. Chaque visuel a pour but d'appuyer les thématiques abordées dans les modules de formation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="footer__left">
+        <div class="footer__brand">
+          <img src="assets/img/logo.png" alt="Logo ISIS" width="40" height="40" />
+          <div class="footer__uni">ISIS</div>
+        </div>
+        <div class="footer__title">Crises sanitaires et économie de la santé</div>
+        <p class="footer__note">Étudiants en 2ᵉ année en sciences infirmières — Analyse de la résilience et du management hospitalier (Tunisie)</p>
+      </div>
+
+      <nav class="footer__right" aria-label="Liens rapides">
+        <div class="footer__links">
+          <a class="link" href="index.html">Accueil</a>
+          <a class="link" href="projet.html">Projet</a>
+          <a class="link" href="themes.html">Thèmes</a>
+          <a class="link" href="equipe.html">Équipe</a>
+          <a class="link" href="ressources.html">Ressources</a>
+          <a class="link" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© <span data-year></span> ISIS</span>
+        <span>Projet L2 Infirmier <span class="sep">•</span> Économie de la Santé</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

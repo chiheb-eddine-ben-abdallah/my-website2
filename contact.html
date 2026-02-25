@@ -1,0 +1,196 @@
+<!-- contact.html -->
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#070A12" />
+  <title>ISIS • Contact</title>
+  <meta name="description" content="Contact — Crises sanitaires et économie de la santé — ISIS." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" data-sticky>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="Aller à l'accueil">
+        <img class="brand__logo" src="assets/img/logo.png" alt="Logo ISIS" width="50" height="50" />
+        <span class="brand__text">
+          <span class="brand__uni">ISIS</span>
+          <span class="brand__title">Crises sanitaires & économie de la santé</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" type="button"
+              aria-label="Ouvrir le menu"
+              aria-expanded="false"
+              aria-controls="nav-menu">
+        <span class="nav__toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <div id="nav-menu" class="nav__menu">
+        <a class="nav__link" href="index.html">Accueil</a>
+        <a class="nav__link" href="projet.html">Projet</a>
+        <a class="nav__link" href="themes.html">Thèmes</a>
+        <a class="nav__link" href="equipe.html">Équipe</a>
+        <a class="nav__link" href="galerie.html">Galerie</a>
+        <a class="nav__link" href="ressources.html">Ressources</a>
+        <a class="nav__link is-active" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__gradient"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__glow bg__glow--a"></div>
+    <div class="bg__glow bg__glow--b"></div>
+  </div>
+
+  <main id="contenu" class="container">
+    <section class="page-head">
+      <div class="page-head__inner glass reveal">
+        <div>
+          <div class="kicker">Contact</div>
+          <h1 class="page-title">Contact</h1>
+          <p class="page-subtitle">
+            Formulaire local (sans backend). Un message de confirmation s’affiche.
+            <!-- TODO: Si vous avez un email officiel, vous pouvez ajouter un mailto -->
+          </p>
+        </div>
+        <div class="page-head__meta">
+          <div class="meta">
+            <span class="meta__label">Université</span>
+            <span class="meta__value">ISIS</span>
+          </div>
+          <div class="meta">
+            <span class="meta__label">Mode</span>
+            <span class="meta__value">Local</span>
+          </div>
+          <div class="meta">
+            <span class="meta__label">Réponse</span>
+            <span class="meta__value">Confirmation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid grid--2">
+        <article class="glass card reveal">
+          <div class="card__header">
+            <h2 class="card__title">Envoyer un message</h2>
+            <p class="card__hint">Champs requis, validation simple</p>
+          </div>
+
+          <div class="card__body">
+            <form class="form" id="contactForm" novalidate aria-label="Formulaire de contact">
+              <div class="field">
+                <label for="nom">Nom complet</label>
+                <input id="nom" name="nom" type="text" autocomplete="name" required
+                       placeholder="Ex. Prénom Nom" />
+                <small class="field__help"><!-- TODO: Message optionnel --></small>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required
+                       placeholder="exemple@email.tn" />
+                <small class="field__help"></small>
+              </div>
+
+              <div class="field">
+                <label for="sujet">Sujet</label>
+                <input id="sujet" name="sujet" type="text" required
+                       placeholder="Objet du message" />
+                <small class="field__help"></small>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required
+                          placeholder="Écrivez votre message..."></textarea>
+                <small class="field__help"></small>
+              </div>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">
+                  Envoyer
+                  <span class="btn__icon" aria-hidden="true">↗</span>
+                </button>
+                <button class="btn btn--ghost" type="reset">Réinitialiser</button>
+              </div>
+
+              <div class="form__status glass" id="formStatus" role="status" aria-live="polite" hidden>
+                Message envoyé (simulation). Merci !
+              </div>
+            </form>
+          </div>
+        </article>
+
+        <aside class="glass card reveal" aria-label="Infos">
+          <div class="card__header">
+            <h2 class="card__title">Infos</h2>
+            <p class="card__hint">À personnaliser</p>
+          </div>
+
+          <div class="card__body prose">
+            <p>
+              <!-- TODO: Remplacer par coordonnées réelles -->
+              Pour toute question sur le projet, vous pouvez contacter l’équipe (emails sur la page Équipe).
+            </p>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <ul class="icon-list">
+              <li><span class="icon" aria-hidden="true">🏛</span> ISIS — Tunisie</li>
+              <li><span class="icon" aria-hidden="true">📘</span> Économie de la santé</li>
+              <li><span class="icon" aria-hidden="true">🧑‍⚕️</span> Niveau — 2ème année infirmier</li>
+            </ul>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <a class="btn btn--small btn--ghost" href="equipe.html">Voir l’équipe</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="footer__left">
+        <div class="footer__brand">
+          <img src="assets/img/logo.png" alt="Logo ISIS" width="40" height="40" />
+          <div class="footer__uni">ISIS</div>
+        </div>
+        <div class="footer__title">Crises sanitaires et économie de la santé</div>
+        <p class="footer__note">Étudiants en 2ᵉ année en sciences infirmières — Analyse de la résilience et du management hospitalier (Tunisie)</p>
+      </div>
+
+      <nav class="footer__right" aria-label="Liens rapides">
+        <div class="footer__links">
+          <a class="link" href="index.html">Accueil</a>
+          <a class="link" href="projet.html">Projet</a>
+          <a class="link" href="themes.html">Thèmes</a>
+          <a class="link" href="equipe.html">Équipe</a>
+          <a class="link" href="ressources.html">Ressources</a>
+          <a class="link" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© <span data-year></span> ISIS</span>
+        <span>Projet L2 Infirmier <span class="sep">•</span> Économie de la Santé</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

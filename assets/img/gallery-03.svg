@@ -1,0 +1,17 @@
+<!-- assets/img/gallery-03.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="Placeholder galerie 3">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC857" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0.70"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="#0B1020"/>
+  <rect x="30" y="30" width="840" height="540" rx="34" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="120" y="110" width="660" height="380" rx="28" fill="url(#g3)" opacity="0.25" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="170" y="160" width="560" height="46" rx="16" fill="rgba(255,255,255,0.10)"/>
+  <rect x="170" y="230" width="430" height="24" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <rect x="170" y="265" width="500" height="24" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <rect x="170" y="300" width="380" height="24" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <text x="70" y="520" font-family="system-ui,Segoe UI,Arial" font-size="18" fill="rgba(234,240,255,0.72)">IMAGE PLACEHOLDER 03</text>
+</svg>
